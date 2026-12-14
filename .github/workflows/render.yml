@@ -1,0 +1,54 @@
+name: Render Stickman
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode repo
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg dan font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Install dependensi Python
+        run: pip install -r requirements.txt
+
+      - name: Siapkan suara dan aset audio
+        run: |
+          for f in vo/*.wav.b64; do base64 -d "$f" > "${f%.b64}"; done
+          python audio_assets.py
+          ls -la vo assets
+
+      - name: Render video stickman
+        run: python render.py
+
+      - name: Unggah hasil render
+        uses: actions/upload-artifact@v4
+        with:
+          name: stickman-video
+          path: output/stickman.mp4
+          retention-days: 14
+
+      - name: Simpan hasil ke branch hasil-render
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B hasil-render
+          git add -f output/stickman.mp4
+          git commit -m "Hasil render stickman" || echo "tidak ada perubahan"
+          git push -f origin hasil-render
