@@ -1,0 +1,140 @@
+name: Swarm Render
+
+# Render video swarm UDIN PECUT di mesin GitHub.
+# Swarm tetap koordinator; paket render di packages/<job>/ di-push,
+# workflow ini render matrix per chunk paralel, gabung, lalu hasil MP4
+# diupload sebagai artifact + release (bisa diunduh tanpa token).
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/**'
+      - '.github/workflows/swarm-render.yml'
+  workflow_dispatch:
+    inputs:
+      package:
+        description: 'Nama paket di packages/ (mis. uji-versi-a)'
+        required: true
+        default: 'uji-versi-a'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: swarm-render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  siapkan:
+    runs-on: ubuntu-latest
+    outputs:
+      package: ${{ steps.pilih.outputs.package }}
+      frames: ${{ steps.pilih.outputs.frames }}
+      fps: ${{ steps.pilih.outputs.fps }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: pilih
+        shell: bash
+        run: |
+          set -euo pipefail
+          PKG="${{ inputs.package }}"
+          if [ -z "$PKG" ]; then
+            PKG=$(git diff --name-only HEAD~1 HEAD -- packages/ 2>/dev/null | head -1 | cut -d/ -f2 || true)
+          fi
+          if [ -z "$PKG" ] || [ ! -f "packages/$PKG/job.json" ]; then
+            PKG=$(ls packages | head -1)
+          fi
+          echo "package=$PKG" >> "$GITHUB_OUTPUT"
+          echo "frames=$(jq -r .frames "packages/$PKG/job.json")" >> "$GITHUB_OUTPUT"
+          echo "fps=$(jq -r .fps "packages/$PKG/job.json")" >> "$GITHUB_OUTPUT"
+          echo "Paket: $PKG"
+
+  render-chunk:
+    needs: siapkan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Render chunk ${{ matrix.chunk }}
+        shell: bash
+        env:
+          PKG: ${{ needs.siapkan.outputs.package }}
+          FRAMES: ${{ needs.siapkan.outputs.frames }}
+          FPS: ${{ needs.siapkan.outputs.fps }}
+          CHUNK: ${{ matrix.chunk }}
+        run: |
+          set -euo pipefail
+          cd "packages/$PKG/app"
+          for f in assets/*.b64; do [ -e "$f" ] && base64 -d "$f" > "${f%.b64}"; done
+          npm install --no-audit --no-fund --loglevel=error
+          PER=$(( (FRAMES + 5) / 6 ))
+          START=$(( CHUNK * PER ))
+          END=$(( START + PER ))
+          if [ "$END" -gt "$FRAMES" ]; then END=$FRAMES; fi
+          echo "Chunk $CHUNK frame $START-$END dari $FRAMES"
+          time node render-node.mjs "$START" "$END" | ffmpeg -y -v error \
+            -f rawvideo -pix_fmt rgba -s 540x960 -r "$FPS" -i - \
+            -vf scale=1080:1920:flags=lanczos \
+            -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p \
+            "$GITHUB_WORKSPACE/chunk-$CHUNK.mp4"
+          ls -lh "$GITHUB_WORKSPACE/chunk-$CHUNK.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: chunk-${{ matrix.chunk }}.mp4
+          retention-days: 3
+
+  gabung:
+    needs: [siapkan, render-chunk]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+      - name: Gabung chunk + audio jadi MP4 final
+        shell: bash
+        env:
+          PKG: ${{ needs.siapkan.outputs.package }}
+        run: |
+          set -euo pipefail
+          ls -lh chunk-*.mp4
+          for i in 0 1 2 3 4 5; do echo "file 'chunk-$i.mp4'"; done > concat.txt
+          base64 -d "packages/$PKG/audio.mp3.b64" > audio.mp3
+          ffmpeg -y -v error -f concat -safe 0 -i concat.txt -i audio.mp3 \
+            -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p \
+            -c:a aac -b:a 128k -shortest -movflags +faststart "$PKG-final.mp4"
+          ffmpeg -y -v error -i "$PKG-final.mp4" \
+            -c:v libx264 -preset medium -crf 26 -pix_fmt yuv420p \
+            -c:a copy -movflags +faststart "$PKG-kirim.mp4"
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_name,width,height -of default=noprint_wrappers=1 "$PKG-final.mp4"
+          ls -lh "$PKG-final.mp4" "$PKG-kirim.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ needs.siapkan.outputs.package }}-mp4
+          path: |
+            ${{ needs.siapkan.outputs.package }}-final.mp4
+            ${{ needs.siapkan.outputs.package }}-kirim.mp4
+          retention-days: 14
+      - name: Terbitkan release agar bisa diunduh tanpa token
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PKG: ${{ needs.siapkan.outputs.package }}
+        run: |
+          set -euo pipefail
+          TAG="render-$PKG-$GITHUB_RUN_NUMBER"
+          gh release create "$TAG" "$PKG-final.mp4" "$PKG-kirim.mp4" \
+            --title "Render $PKG run $GITHUB_RUN_NUMBER" \
+            --notes "Hasil render swarm UDIN PECUT di GitHub Actions. Paket: $PKG."
+          echo "Release: $TAG"
