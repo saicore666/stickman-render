@@ -21,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: swarm-render-${{ github.ref }}
+  group: swarm-render-${{ github.run_id }}
   cancel-in-progress: false
 
 jobs:
