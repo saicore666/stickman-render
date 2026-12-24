@@ -40,11 +40,11 @@ jobs:
         run: |
           set -euo pipefail
           PKG="${{ inputs.package }}"
-          if [ -z "$PKG" ]; then
-            PKG=$(git diff --name-only HEAD~1 HEAD -- packages/ 2>/dev/null | head -1 | cut -d/ -f2 || true)
+          if [ -z "$PKG" ] && [ -f packages/AKTIF ]; then
+            PKG=$(tr -d '[:space:]' < packages/AKTIF)
           fi
           if [ -z "$PKG" ] || [ ! -f "packages/$PKG/job.json" ]; then
-            PKG=$(ls packages | head -1)
+            PKG=$(git diff --name-only HEAD~1 HEAD -- packages/ 2>/dev/null | grep -v '^packages/AKTIF$' | head -1 | cut -d/ -f2 || true)
           fi
           echo "package=$PKG" >> "$GITHUB_OUTPUT"
           echo "frames=$(jq -r .frames "packages/$PKG/job.json")" >> "$GITHUB_OUTPUT"
