@@ -41,7 +41,7 @@ function drawBG(c,t,st,sc){
   rr(c,640,330,190,190,14);c.fillStyle='#1F2937';c.fill();c.lineWidth=7;c.strokeStyle=INK;c.stroke();
   text(c,'MENU',735,370,34,'#FFD500');text(c,'Kopi 8rb',735,425,30,'#fff');text(c,'Teh 5rb',735,475,30,'#fff');
   // door right, lit
-  const doorOpen=(sc.id===6&&t-sc.start<2.2)||sc.id===7;
+  const doorOpen=(sc.id===6&&t-sc.start<2.2);
   rr(c,880,330,170,820,10);c.fillStyle=doorOpen?'#FDE68A':'#92400E';c.fill();c.lineWidth=9;c.strokeStyle=INK;c.stroke();
   rr(c,905,370,120,300,8);c.fillStyle=doorOpen?'#FFF7CC':'#B45309';c.fill();c.stroke();
   circle(c,1015,760,14,'#FFD500');
@@ -55,13 +55,13 @@ function drawBG(c,t,st,sc){
 }
 function drawCharacter(c,who,cx,groundY,scale,expr,mouth,t,opts={}){
   const bob=Math.sin(t*2+(who==='Bimo'?2:who==='BuSari'?4:0))*4;
-  const skin=who==='Raka'?'#F2C49B':who==='Bimo'?'#E8A87C':'#E8B08A';
+  const skin=who==='Raka'?'#F2C49B':who==='Bimo'?'#C68642':'#F2C49B';
   const shirt=who==='Raka'?'#F59E0B':who==='Bimo'?'#14B8A6':'#9333EA';
   c.save();c.translate(cx,groundY+bob);c.scale(scale,scale);
   // body
   rr(c,-150,-430,300,430,70);c.fillStyle=shirt;c.fill();c.lineWidth=9;c.strokeStyle=INK;c.stroke();
   if(who==='Raka'){rr(c,-85,-190,170,120,24);c.fillStyle='#D97706';c.fill();c.stroke();}
-  if(who==='BuSari'){rr(c,-105,-360,210,360,40);c.fillStyle='#22C55E';c.fill();c.stroke();rr(c,-60,-190,120,110,16);c.fillStyle='#15803D';c.fill();c.stroke();}
+  if(who==='BuSari'){rr(c,-105,-360,210,360,40);c.fillStyle='#16A34A';c.fill();c.stroke();rr(c,-60,-190,120,110,16);c.fillStyle='#15803D';c.fill();c.stroke();}
   // arms
   const armSwing=opts.arm??Math.sin(t*2.2)*0.12;
   c.lineCap='round';c.strokeStyle=shirt;c.lineWidth=62;
@@ -77,7 +77,7 @@ function drawCharacter(c,who,cx,groundY,scale,expr,mouth,t,opts={}){
   circle(c,-155,hy+10,30,skin);circle(c,155,hy+10,30,skin);
   // hair / accessories
   if(who==='Raka'){c.fillStyle='#111827';c.beginPath();for(let i=0;i<7;i++){const x=-140+i*46;c.moveTo(x,hy-105);c.lineTo(x+24,hy-205-(i%2)*28);c.lineTo(x+48,hy-100);}c.closePath();c.fill();c.lineWidth=6;c.strokeStyle=INK;c.stroke();}
-  if(who==='Bimo'){c.fillStyle='#D62828';c.beginPath();c.arc(0,hy-55,158,Math.PI,0);c.fill();c.lineWidth=8;c.strokeStyle=INK;c.stroke();rr(c,-235,hy-95,110,38,18);c.fill();c.stroke();circle(c,0,hy-205,24,'#991B1B');}
+  if(who==='Bimo'){c.fillStyle='#DC2626';c.beginPath();c.arc(0,hy-55,158,Math.PI,0);c.fill();c.lineWidth=8;c.strokeStyle=INK;c.stroke();rr(c,-235,hy-95,110,38,18);c.fill();c.stroke();circle(c,0,hy-205,24,'#991B1B');}
   if(who==='BuSari'){circle(c,0,hy-175,62,'#9CA3AF');c.fillStyle='#4B5563';c.beginPath();c.arc(0,hy-45,158,Math.PI*1.02,Math.PI*1.98);c.lineTo(120,hy-105);c.quadraticCurveTo(0,hy-165,-120,hy-105);c.closePath();c.fill();}
   // blush
   c.fillStyle='rgba(252,165,165,.75)';c.beginPath();c.ellipse(-95,hy+48,34,18,0,0,7);c.fill();c.beginPath();c.ellipse(95,hy+48,34,18,0,0,7);c.fill();
@@ -99,7 +99,7 @@ function drawCharacter(c,who,cx,groundY,scale,expr,mouth,t,opts={}){
   c.lineWidth=6;c.beginPath();c.moveTo(4,hy+22);c.quadraticCurveTo(16,hy+42,2,hy+52);c.stroke();
   // mouth
   const my=hy+92;
-  if(mouth>0.08){c.beginPath();c.ellipse(0,my,38,14+mouth*34,0,0,7);c.fillStyle='#7F1D1D';c.fill();c.lineWidth=6;c.strokeStyle=INK;c.stroke();c.fillStyle='#FCA5A5';c.beginPath();c.ellipse(0,my+16+mouth*16,24,10,0,0,7);c.fill();}
+  if(mouth>0.08){c.beginPath();c.ellipse(0,my,34,10+mouth*26,0,0,7);c.fillStyle='#7F1D1D';c.fill();c.lineWidth=6;c.strokeStyle=INK;c.stroke();c.fillStyle='#FCA5A5';c.beginPath();c.ellipse(0,my+16+mouth*16,24,10,0,0,7);c.fill();}
   else{c.lineWidth=10;c.strokeStyle=INK;c.beginPath();
     if(expr==='kesal'||expr==='bosan'){c.moveTo(-42,my+16);c.quadraticCurveTo(0,my-12,42,my+16);}
     else if(expr==='kaget'||expr==='bengong'){c.arc(0,my,22,0,7);}
@@ -113,22 +113,22 @@ function drawTable(c,t,st,sc){
   c.fillStyle='#5B3418';c.fillRect(150,1275,55,175);c.fillRect(875,1275,55,175);
   // coffee cup left-center
   const cupX=340;
-  if(st.steam>0){c.strokeStyle='rgba(255,255,255,.9)';c.lineWidth=10;c.lineCap='round';
-    for(let i=0;i<Math.ceil(st.steam);i++){const x=cupX-42+i*42,ph=Math.sin(t*3+i*2)*10;c.beginPath();c.moveTo(x,1085);c.bezierCurveTo(x-22+ph,1025,x+24-ph,985,x+ph,925);c.stroke();}}
+  if(st.steam>0){c.strokeStyle=`rgba(255,255,255,${Math.min(.9,.25+st.steam*.25)})`;c.lineWidth=6+st.steam*2;c.lineCap='round';
+    for(let i=0;i<Math.ceil(st.steam);i++){const x=cupX-42+i*42,ph=Math.sin(t*3+i*2)*10;c.beginPath();c.moveTo(x,1085);c.bezierCurveTo(x-22+ph,1045,x+24-ph,1015,x+ph,985);c.stroke();}}
   rr(c,cupX-78,1095,156,92,20);c.fillStyle='#fff';c.fill();c.lineWidth=8;c.strokeStyle=INK;c.stroke();
   c.beginPath();c.arc(cupX+92,1140,36,-1.2,1.2);c.lineWidth=13;c.stroke();
   c.fillStyle='#3B2314';c.beginPath();c.ellipse(cupX,1102,68,16,0,0,7);c.fill();
   text(c,st.steam>0?'KOPI':'DINGIN',cupX,1150,28,st.steam>0?'#92400E':'#2563EB');
-  if(sc.id>=6){const x2=740;if(sc.id===7){c.strokeStyle='rgba(255,255,255,.9)';c.lineWidth=9;for(let i=0;i<2;i++){const x=x2-25+i*50;c.beginPath();c.moveTo(x,1085);c.bezierCurveTo(x-18,1025,x+18,985,x,935);c.stroke();}}
+  if(sc.id>=7){const x2=740;if(sc.id===7){c.strokeStyle='rgba(255,255,255,.9)';c.lineWidth=9;for(let i=0;i<2;i++){const x=x2-25+i*50;c.beginPath();c.moveTo(x,1085);c.bezierCurveTo(x-18,1025,x+18,985,x,935);c.stroke();}}
     rr(c,x2-70,1095,140,92,20);c.fillStyle='#FEF3C7';c.fill();c.lineWidth=8;c.strokeStyle=INK;c.stroke();c.fillStyle='#3B2314';c.beginPath();c.ellipse(x2,1102,60,15,0,0,7);c.fill();}
   // phone on table
-  rr(c,492,1065,150,150,18);c.fillStyle='#111827';c.fill();c.lineWidth=7;c.strokeStyle=INK;c.stroke();
-  rr(c,506,1080,122,120,10);c.fillStyle='#E0F2FE';c.fill();
-  text(c,st.time,567,1125,42,'#111827');text(c,'🔋 '+st.bat,567,1172,27,'#DC2626');
+  rr(c,448,1065,140,150,18);c.fillStyle='#111827';c.fill();c.lineWidth=7;c.strokeStyle=INK;c.stroke();
+  rr(c,460,1080,116,120,10);c.fillStyle='#E0F2FE';c.fill();
+  text(c,st.time,518,1125,38,'#111827');text(c,'🔋 '+st.bat,518,1172,24,'#DC2626');
 }
 function drawPhoneInsert(c,t,sc){
   if(sc.id!==2&&sc.id!==5)return;
-  const x=590,y=930,w=430,h=430;
+  const x=610,y=680,w=410,h=430;
   rr(c,x,y,w,h,34);c.fillStyle='#111827';c.fill();c.lineWidth=9;c.strokeStyle=INK;c.stroke();
   rr(c,x+18,y+18,w-36,h-36,24);c.fillStyle='#DCFCE7';c.fill();
   text(c,'Bimo',x+w/2,y+62,40,'#14532D');
@@ -168,7 +168,7 @@ export function drawFrame(c,t){
   const sc=sceneAt(t);const st={...STATE[sc.id]};
   if(sc.id===5&&t>=44.8)st.bat='8%';
   const ln=lineAt(t);
-  const mouthFor=who=>(ln&&ln.speaker===who)?(0.35+0.65*Math.abs(Math.sin(t*16))):0;
+  const mouthFor=who=>(ln&&ln.speaker===who)?(0.08+0.55*Math.abs(Math.sin(t*16))):0;
   if(t>=TL.endcard_start){
     drawBG(c,t,STATE[7],{id:7,start:0,end:99});
     drawCharacter(c,'Raka',320,1290,0.95,'lega',0,t);
@@ -191,14 +191,14 @@ export function drawFrame(c,t){
   }else if(sc.id===2){
     drawCharacter(c,'Raka',340,1290,0.98,'lega',mouthFor('Raka'),t);
   }else if(sc.id===3){
-    drawCharacter(c,'Raka',300,1290,0.92,'bosan',mouthFor('Raka'),t);
+    drawCharacter(c,'Raka',340,1290,0.98,'bosan',mouthFor('Raka'),t);
     drawCharacter(c,'BuSari',780,1290,0.92,'ramah',mouthFor('BuSari'),t);
   }else if(sc.id===4){
     const look=Math.sin(t*1.4)>0.6?0.7:0;
-    drawCharacter(c,'Raka',380,1290,0.98,'bosan',mouthFor('Raka'),t,{arm:look});
+    drawCharacter(c,'Raka',340,1290,0.98,'bosan',mouthFor('Raka'),t,{arm:look});
   }else if(sc.id===5){
     const expr=t<42.802?'kesal':(t<46?'kaget':'malu');
-    drawCharacter(c,'Raka',320,1310,1.0,expr,mouthFor('Raka'),t,{bag:t<40,arm:0.5});
+    drawCharacter(c,'Raka',320,1310,1.0,expr,mouthFor('Raka'),t,{bag:true,arm:0.5});
   }else if(sc.id===6){
     drawCharacter(c,'Raka',300,1290,0.95,'bengong',mouthFor('Raka'),t);
     const p=Math.min(1,Math.max(0,(t-sc.start)/1.6));const bx=940-(940-740)*(p*p*(3-2*p));
