@@ -1,0 +1,2556 @@
+{
+ "total": 255,
+ "total_byte": 5134531,
+ "aset": [
+  {
+   "kategori": "brand",
+   "path": "res://assets/brand/ikon-mistvale.png",
+   "sumber": "ikon-mistvale-1.png",
+   "ukuran": [
+    512,
+    512
+   ],
+   "byte": 241820
+  },
+  {
+   "kategori": "brand",
+   "path": "res://assets/brand/logo-mistvale.png",
+   "sumber": "logo-mistvale-3.png",
+   "ukuran": [
+    1024,
+    576
+   ],
+   "byte": 202168
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-anjing-ember.png",
+   "sumber": "aset-blender/tambahan-idle/companion-anjing-ember.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 24566
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-burung-hantu.png",
+   "sumber": "aset-blender/tambahan-idle/companion-burung-hantu.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 21838
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-katak-danau.png",
+   "sumber": "aset-blender/tambahan-idle/companion-katak-danau.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 25996
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-kelinci-bulan.png",
+   "sumber": "aset-blender/tambahan-idle/companion-kelinci-bulan.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 25227
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-kucing-awan.png",
+   "sumber": "aset-blender/tambahan-idle/companion-kucing-awan.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 23105
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-kupu-kabut.png",
+   "sumber": "aset-blender/tambahan-idle/companion-kupu-kabut.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 27569
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-lebah-madu.png",
+   "sumber": "aset-blender/tambahan-idle/companion-lebah-madu.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 23644
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-naga-kecil.png",
+   "sumber": "aset-blender/tambahan-idle/companion-naga-kecil.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 28736
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-panda-bambu.png",
+   "sumber": "aset-blender/tambahan-idle/companion-panda-bambu.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 21755
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-penguin-es.png",
+   "sumber": "aset-blender/tambahan-idle/companion-penguin-es.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 22853
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-rubah-salju.png",
+   "sumber": "aset-blender/tambahan-idle/companion-rubah-salju.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 22887
+  },
+  {
+   "kategori": "companion",
+   "path": "res://assets/companion/companion-tupai-biji.png",
+   "sumber": "aset-blender/tambahan-idle/companion-tupai-biji.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 24621
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-air-1.png",
+   "sumber": "aset-blender/tambahan-idle/efek-air-1.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 52575
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-air-2.png",
+   "sumber": "aset-blender/tambahan-idle/efek-air-2.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 53311
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-air-3.png",
+   "sumber": "aset-blender/tambahan-idle/efek-air-3.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 53523
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-api-1.png",
+   "sumber": "aset-blender/tambahan-idle/efek-api-1.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 30037
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-api-2.png",
+   "sumber": "aset-blender/tambahan-idle/efek-api-2.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 29760
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-api-3.png",
+   "sumber": "aset-blender/tambahan-idle/efek-api-3.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 29972
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-petir-1.png",
+   "sumber": "aset-blender/tambahan-idle/efek-petir-1.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 27533
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-petir-2.png",
+   "sumber": "aset-blender/tambahan-idle/efek-petir-2.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 27533
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-petir-3.png",
+   "sumber": "aset-blender/tambahan-idle/efek-petir-3.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 27533
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-tebasan-1.png",
+   "sumber": "aset-blender/tambahan-idle/efek-tebasan-1.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 24505
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-tebasan-2.png",
+   "sumber": "aset-blender/tambahan-idle/efek-tebasan-2.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 25262
+  },
+  {
+   "kategori": "efek",
+   "path": "res://assets/efek/efek-tebasan-3.png",
+   "sumber": "aset-blender/tambahan-idle/efek-tebasan-3.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 25034
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-01-anting-rubi.png",
+   "sumber": "aset-blender/ikon-idle/anting-01-anting-rubi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8970
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-01-anting-topas.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-01-anting-topas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7464
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-02-anting-ametis.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-02-anting-ametis.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7524
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-02-anting-mutiara.png",
+   "sumber": "aset-blender/ikon-idle/anting-02-anting-mutiara.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10066
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-03-anting-daun.png",
+   "sumber": "aset-blender/ikon-idle/anting-03-anting-daun.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9104
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-03-anting-opal.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-03-anting-opal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6664
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-04-anting-berlian.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-04-anting-berlian.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7390
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-04-anting-hati.png",
+   "sumber": "aset-blender/ikon-idle/anting-04-anting-hati.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10403
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-05-anting-bintang.png",
+   "sumber": "aset-blender/ikon-idle/anting-05-anting-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10835
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-05-anting-onyx.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-05-anting-onyx.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7456
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-06-anting-giok.png",
+   "sumber": "aset-blender/ikon-idle/anting-06-anting-giok.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9992
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-06-anting-turkuois.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-06-anting-turkuois.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6530
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-07-anting-koral.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-07-anting-koral.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7465
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-08-anting-amber.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-08-anting-amber.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7552
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-09-anting-kuarsa.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-09-anting-kuarsa.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6646
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-10-anting-obsidian.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-10-anting-obsidian.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7407
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-11-anting-bulan-perak.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-11-anting-bulan-perak.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7491
+  },
+  {
+   "kategori": "ikon-anting",
+   "path": "res://assets/ikon/anting/anting-12-anting-naga-emas.png",
+   "sumber": "aset-blender/ikon-idle-2/anting-12-anting-naga-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6521
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-01-zirah-bintang.png",
+   "sumber": "aset-blender/ikon-idle/armor-01-zirah-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12373
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-01-zirah-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-01-zirah-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9347
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-02-zirah-angin.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-02-zirah-angin.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8789
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-02-zirah-surya.png",
+   "sumber": "aset-blender/ikon-idle/armor-02-zirah-surya.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12557
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-03-zirah-daun.png",
+   "sumber": "aset-blender/ikon-idle/armor-03-zirah-daun.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11284
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-03-zirah-samudra.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-03-zirah-samudra.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9237
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-04-zirah-bara.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-04-zirah-bara.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8646
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-04-zirah-danau.png",
+   "sumber": "aset-blender/ikon-idle/armor-04-zirah-danau.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11460
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-05-zirah-bulan.png",
+   "sumber": "aset-blender/ikon-idle/armor-05-zirah-bulan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12174
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-05-zirah-petir.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-05-zirah-petir.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8484
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-06-zirah-api.png",
+   "sumber": "aset-blender/ikon-idle/armor-06-zirah-api.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11174
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-06-zirah-bulan.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-06-zirah-bulan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9043
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-07-zirah-gunung.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-07-zirah-gunung.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9243
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-08-zirah-kristal.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-08-zirah-kristal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8767
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-09-zirah-bayangan.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-09-zirah-bayangan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8986
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-10-zirah-pelangi.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-10-zirah-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8889
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-11-zirah-rimba.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-11-zirah-rimba.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8729
+  },
+  {
+   "kategori": "ikon-armor",
+   "path": "res://assets/ikon/armor/armor-12-zirah-naga.png",
+   "sumber": "aset-blender/ikon-idle-2/armor-12-zirah-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8844
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-01-cincin-rubi.png",
+   "sumber": "aset-blender/ikon-idle/cincin-01-cincin-rubi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13670
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-01-cincin-topas.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-01-cincin-topas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12382
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-02-cincin-ametis.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-02-cincin-ametis.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12412
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-02-cincin-safir.png",
+   "sumber": "aset-blender/ikon-idle/cincin-02-cincin-safir.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 14985
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-03-cincin-opal.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-03-cincin-opal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12389
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-03-cincin-zamrud.png",
+   "sumber": "aset-blender/ikon-idle/cincin-03-cincin-zamrud.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 14000
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-04-cincin-berlian.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-04-cincin-berlian.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12248
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-04-cincin-hati.png",
+   "sumber": "aset-blender/ikon-idle/cincin-04-cincin-hati.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 15049
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-05-cincin-bintang.png",
+   "sumber": "aset-blender/ikon-idle/cincin-05-cincin-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 15195
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-05-cincin-onyx.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-05-cincin-onyx.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12254
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-06-cincin-raja.png",
+   "sumber": "aset-blender/ikon-idle/cincin-06-cincin-raja.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13030
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-06-cincin-turkuois.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-06-cincin-turkuois.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12321
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-07-cincin-koral.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-07-cincin-koral.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12412
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-08-cincin-amber.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-08-cincin-amber.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12335
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-09-cincin-kuarsa.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-09-cincin-kuarsa.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12359
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-10-cincin-obsidian.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-10-cincin-obsidian.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12309
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-11-cincin-bulan-perak.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-11-cincin-bulan-perak.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12410
+  },
+  {
+   "kategori": "ikon-cincin",
+   "path": "res://assets/ikon/cincin/cincin-12-cincin-naga-emas.png",
+   "sumber": "aset-blender/ikon-idle-2/cincin-12-cincin-naga-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12292
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-01-anak-naga-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-01-anak-naga-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12921
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-01-slime-daun.png",
+   "sumber": "aset-blender/ikon-idle/companion-01-slime-daun.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8765
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-02-burung-phoenix-kecil.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-02-burung-phoenix-kecil.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12996
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-02-kucing-jingga.png",
+   "sumber": "aset-blender/ikon-idle/companion-02-kucing-jingga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11185
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-03-hantu-ungu.png",
+   "sumber": "aset-blender/ikon-idle/companion-03-hantu-ungu.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16461
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-03-kura-kristal.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-03-kura-kristal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12503
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-04-kelinci-awan.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-04-kelinci-awan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7686
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-04-rubah-api.png",
+   "sumber": "aset-blender/ikon-idle/companion-04-rubah-api.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12055
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-05-kucing-bulan.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-05-kucing-bulan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12451
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-05-kura-danau.png",
+   "sumber": "aset-blender/ikon-idle/companion-05-kura-danau.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11973
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-06-anjing-bara.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-06-anjing-bara.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13179
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-06-kelelawar-malam.png",
+   "sumber": "aset-blender/ikon-idle/companion-06-kelelawar-malam.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 14451
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-07-panda-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-07-panda-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12354
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-08-lebah-emas.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-08-lebah-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8050
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-09-kupu-bintang.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-09-kupu-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12525
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-10-katak-pelangi.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-10-katak-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13059
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-11-tupai-angin.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-11-tupai-angin.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12247
+  },
+  {
+   "kategori": "ikon-companion",
+   "path": "res://assets/ikon/companion/companion-12-hantu-danau.png",
+   "sumber": "aset-blender/ikon-idle-2/companion-12-hantu-danau.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7809
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-01-liontin-tetes.png",
+   "sumber": "aset-blender/ikon-idle/kalung-01-liontin-tetes.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13287
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-01-liontin-topas.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-01-liontin-topas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8563
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-02-liontin-ametis.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-02-liontin-ametis.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8772
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-02-liontin-bulan.png",
+   "sumber": "aset-blender/ikon-idle/kalung-02-liontin-bulan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13529
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-03-liontin-daun.png",
+   "sumber": "aset-blender/ikon-idle/kalung-03-liontin-daun.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13354
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-03-liontin-opal.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-03-liontin-opal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8815
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-04-liontin-berlian.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-04-liontin-berlian.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8432
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-04-liontin-hati.png",
+   "sumber": "aset-blender/ikon-idle/kalung-04-liontin-hati.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13904
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-05-liontin-bintang.png",
+   "sumber": "aset-blender/ikon-idle/kalung-05-liontin-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 14705
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-05-liontin-onyx.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-05-liontin-onyx.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8616
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-06-liontin-giok.png",
+   "sumber": "aset-blender/ikon-idle/kalung-06-liontin-giok.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13743
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-06-liontin-turkuois.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-06-liontin-turkuois.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8818
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-07-liontin-koral.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-07-liontin-koral.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8541
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-08-liontin-amber.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-08-liontin-amber.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8803
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-09-liontin-kuarsa.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-09-liontin-kuarsa.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8848
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-10-liontin-obsidian.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-10-liontin-obsidian.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8494
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-11-liontin-bulan-perak.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-11-liontin-bulan-perak.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8710
+  },
+  {
+   "kategori": "ikon-kalung",
+   "path": "res://assets/ikon/kalung/kalung-12-liontin-naga-emas.png",
+   "sumber": "aset-blender/ikon-idle-2/kalung-12-liontin-naga-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8745
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-01-bola-kristal.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-01-bola-kristal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9106
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-01-bola-pelangi.png",
+   "sumber": "aset-blender/ikon-idle/mainan-01-bola-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9408
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-02-gasing-bintang.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-02-gasing-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8979
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-02-gasing-ungu.png",
+   "sumber": "aset-blender/ikon-idle/mainan-02-gasing-ungu.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9723
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-03-bebek-karet.png",
+   "sumber": "aset-blender/ikon-idle/mainan-03-bebek-karet.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9352
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-03-bebek-pelangi.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-03-bebek-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10076
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-04-layangan-naga.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-04-layangan-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9413
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-04-layangan.png",
+   "sumber": "aset-blender/ikon-idle/mainan-04-layangan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6120
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-05-drum-kecil.png",
+   "sumber": "aset-blender/ikon-idle/mainan-05-drum-kecil.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11639
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-05-drum-petir.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-05-drum-petir.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8885
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-06-boneka-beruang.png",
+   "sumber": "aset-blender/ikon-idle/mainan-06-boneka-beruang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 15050
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-06-boneka-kucing.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-06-boneka-kucing.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11124
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-07-bola-gunung.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-07-bola-gunung.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9121
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-08-gasing-kristal.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-08-gasing-kristal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8935
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-09-bebek-bayangan.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-09-bebek-bayangan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9674
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-10-layangan-pelangi.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-10-layangan-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9648
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-11-drum-rimba.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-11-drum-rimba.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8892
+  },
+  {
+   "kategori": "ikon-mainan",
+   "path": "res://assets/ikon/mainan/mainan-12-boneka-naga.png",
+   "sumber": "aset-blender/ikon-idle-2/mainan-12-boneka-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11047
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-01-cermin-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-01-cermin-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10581
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-01-kristal-kabut.png",
+   "sumber": "aset-blender/ikon-idle/relic-01-kristal-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 15432
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-02-kompas-bintang.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-02-kompas-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 14033
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-02-topeng-rimba.png",
+   "sumber": "aset-blender/ikon-idle/relic-02-topeng-rimba.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 12158
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-03-mahkota-raja.png",
+   "sumber": "aset-blender/ikon-idle/relic-03-mahkota-raja.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16807
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-03-peta-harta.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-03-peta-harta.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8726
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-04-buku-mantra.png",
+   "sumber": "aset-blender/ikon-idle/relic-04-buku-mantra.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13622
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-04-lonceng-angin.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-04-lonceng-angin.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9563
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-05-kunci-kuno.png",
+   "sumber": "aset-blender/ikon-idle/relic-05-kunci-kuno.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17280
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-05-topi-penyihir.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-05-topi-penyihir.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9577
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-06-cawan-emas.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-06-cawan-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10282
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-06-jam-pasir.png",
+   "sumber": "aset-blender/ikon-idle/relic-06-jam-pasir.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7183
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-07-cermin-bintang.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-07-cermin-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10469
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-08-kompas-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-08-kompas-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 13897
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-09-peta-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-09-peta-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8697
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-10-lonceng-pelangi.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-10-lonceng-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9720
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-11-topi-rimba.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-11-topi-rimba.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9414
+  },
+  {
+   "kategori": "ikon-relic",
+   "path": "res://assets/ikon/relic/relic-12-cawan-naga.png",
+   "sumber": "aset-blender/ikon-idle-2/relic-12-cawan-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10220
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-01-pedang-fajar.png",
+   "sumber": "aset-blender/ikon-idle/senjata-01-pedang-fajar.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 4667
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-01-pedang-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-01-pedang-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9730
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-02-busur-angin.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-02-busur-angin.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8877
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-02-busur-danau.png",
+   "sumber": "aset-blender/ikon-idle/senjata-02-busur-danau.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7936
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-03-tongkat-danau.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-03-tongkat-danau.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10431
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-03-tongkat-kabut.png",
+   "sumber": "aset-blender/ikon-idle/senjata-03-tongkat-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 14923
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-04-kapak-bara.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-04-kapak-bara.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9029
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-04-kapak-rimba.png",
+   "sumber": "aset-blender/ikon-idle/senjata-04-kapak-rimba.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8274
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-05-tombak-naga.png",
+   "sumber": "aset-blender/ikon-idle/senjata-05-tombak-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8195
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-05-tombak-petir.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-05-tombak-petir.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7420
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-06-belati-giok.png",
+   "sumber": "aset-blender/ikon-idle/senjata-06-belati-giok.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6035
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-06-palu-bulan.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-06-palu-bulan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8361
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-07-pedang-gunung.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-07-pedang-gunung.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9808
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-08-busur-samudra.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-08-busur-samudra.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8901
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-09-tongkat-bayangan.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-09-tongkat-bayangan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10322
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-10-kapak-kristal.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-10-kapak-kristal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8988
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-11-tombak-bintang.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-11-tombak-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7539
+  },
+  {
+   "kategori": "ikon-senjata",
+   "path": "res://assets/ikon/senjata/senjata-12-palu-naga.png",
+   "sumber": "aset-blender/ikon-idle-2/senjata-12-palu-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8315
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/convert-01-gold-ke-gem.png",
+   "sumber": "aset-blender/ikon-shop/convert-01-gold-ke-gem.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9949
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/kunci-01-kunci-kabut.png",
+   "sumber": "aset-blender/ikon-shop/kunci-01-kunci-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8420
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/kunci-02-kunci-dungeon.png",
+   "sumber": "aset-blender/ikon-shop/kunci-02-kunci-dungeon.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9220
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/kunci-03-kunci-emas.png",
+   "sumber": "aset-blender/ikon-shop/kunci-03-kunci-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 8833
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/pet-01-pet-slime.png",
+   "sumber": "aset-blender/ikon-shop/pet-01-pet-slime.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 9815
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/pet-02-pet-kucing.png",
+   "sumber": "aset-blender/ikon-shop/pet-02-pet-kucing.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10230
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/pet-03-pet-kelinci.png",
+   "sumber": "aset-blender/ikon-shop/pet-03-pet-kelinci.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10366
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/pet-04-pet-naga.png",
+   "sumber": "aset-blender/ikon-shop/pet-04-pet-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 11459
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/pet-05-pet-hantu.png",
+   "sumber": "aset-blender/ikon-shop/pet-05-pet-hantu.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 10001
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/peti-01-peti-equip.png",
+   "sumber": "aset-blender/ikon-shop/peti-01-peti-equip.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 5908
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/peti-02-peti-companion.png",
+   "sumber": "aset-blender/ikon-shop/peti-02-peti-companion.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6214
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/peti-03-peti-emas.png",
+   "sumber": "aset-blender/ikon-shop/peti-03-peti-emas.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6168
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/peti-04-peti-kabut.png",
+   "sumber": "aset-blender/ikon-shop/peti-04-peti-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6155
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/shard-01-pecahan-kristal.png",
+   "sumber": "aset-blender/ikon-shop/shard-01-pecahan-kristal.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7551
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/shard-02-shard-job.png",
+   "sumber": "aset-blender/ikon-shop/shard-02-shard-job.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7523
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/shard-03-air-mata-kabut.png",
+   "sumber": "aset-blender/ikon-shop/shard-03-air-mata-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7567
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/shard-04-batu-tempa.png",
+   "sumber": "aset-blender/ikon-shop/shard-04-batu-tempa.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 7751
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/tiket-01-tiket-putar.png",
+   "sumber": "aset-blender/ikon-shop/tiket-01-tiket-putar.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6121
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/tiket-02-tiket-putar-10.png",
+   "sumber": "aset-blender/ikon-shop/tiket-02-tiket-putar-10.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 5987
+  },
+  {
+   "kategori": "ikon-shop",
+   "path": "res://assets/ikon/shop/tiket-03-tiket-event.png",
+   "sumber": "aset-blender/ikon-shop/tiket-03-tiket-event.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 6140
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-01-bola-api.png",
+   "sumber": "aset-blender/ikon-idle/skill-01-bola-api.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16006
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-01-pusaran-angin.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-01-pusaran-angin.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 20007
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-02-gelombang-air.png",
+   "sumber": "aset-blender/ikon-idle/skill-02-gelombang-air.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16307
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-02-hujan-meteor.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-02-hujan-meteor.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17437
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-03-akar-duri.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-03-akar-duri.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16867
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-03-petir-kabut.png",
+   "sumber": "aset-blender/ikon-idle/skill-03-petir-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16257
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-04-daun-penyembuh.png",
+   "sumber": "aset-blender/ikon-idle/skill-04-daun-penyembuh.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16786
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-04-perisai-cahaya.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-04-perisai-cahaya.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17496
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-05-badai-es.png",
+   "sumber": "aset-blender/ikon-idle/skill-05-badai-es.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17696
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-05-ledakan-bara.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-05-ledakan-bara.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16022
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-06-bulan-bintang.png",
+   "sumber": "aset-blender/ikon-idle/skill-06-bulan-bintang.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17864
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-06-pusaran-air.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-06-pusaran-air.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 19658
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-07-badai-angin.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-07-badai-angin.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 20189
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-08-hujan-kabut.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-08-hujan-kabut.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16676
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-09-petir-bayangan.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-09-petir-bayangan.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 16329
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-10-bulan-pelangi.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-10-bulan-pelangi.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17355
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-11-awan-rimba.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-11-awan-rimba.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 17232
+  },
+  {
+   "kategori": "ikon-skill",
+   "path": "res://assets/ikon/skill/skill-12-bintang-naga.png",
+   "sumber": "aset-blender/ikon-idle-2/skill-12-bintang-naga.png",
+   "ukuran": [
+    128,
+    128
+   ],
+   "byte": 19477
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-danau-cermin.png",
+   "sumber": "aset-blender/tambahan-idle/latar-danau-cermin.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 164755
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-desa-kertawangi.png",
+   "sumber": "aset-blender/tambahan-idle/latar-desa-kertawangi.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 147774
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-gua-kristal.png",
+   "sumber": "aset-blender/tambahan-idle/latar-gua-kristal.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 118735
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-hutan-pinus.png",
+   "sumber": "aset-blender/tambahan-idle/latar-hutan-pinus.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 164818
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-ladang-sungai.png",
+   "sumber": "aset-blender/tambahan-idle/latar-ladang-sungai.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 164210
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-lembah-kabut.png",
+   "sumber": "aset-blender/tambahan-idle/latar-lembah-kabut.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 186828
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-reruntuhan-selatan.png",
+   "sumber": "aset-blender/tambahan-idle/latar-reruntuhan-selatan.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 122952
+  },
+  {
+   "kategori": "latar",
+   "path": "res://assets/latar/latar-tebing-angin.png",
+   "sumber": "aset-blender/tambahan-idle/latar-tebing-angin.png",
+   "ukuran": [
+    1024,
+    640
+   ],
+   "byte": 156527
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-capung-kaca.png",
+   "sumber": "aset-blender/tambahan-idle/monster-capung-kaca.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 26526
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-goblin-rimba.png",
+   "sumber": "aset-blender/tambahan-idle/monster-goblin-rimba.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 30599
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-golem-kristal.png",
+   "sumber": "aset-blender/tambahan-idle/monster-golem-kristal.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 26342
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-jamur-berjalan.png",
+   "sumber": "aset-blender/tambahan-idle/monster-jamur-berjalan.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 29705
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-kepiting-danau.png",
+   "sumber": "aset-blender/tambahan-idle/monster-kepiting-danau.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 30610
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-kura-danau.png",
+   "sumber": "aset-blender/tambahan-idle/monster-kura-danau.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 27935
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-roh-kunang.png",
+   "sumber": "aset-blender/tambahan-idle/monster-roh-kunang.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 78124
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-serigala-kabut.png",
+   "sumber": "aset-blender/tambahan-idle/monster-serigala-kabut.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 28512
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-slime-api.png",
+   "sumber": "aset-blender/tambahan-idle/monster-slime-api.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 26023
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-slime-daun.png",
+   "sumber": "aset-blender/tambahan-idle/monster-slime-daun.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 25895
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-slime-es.png",
+   "sumber": "aset-blender/tambahan-idle/monster-slime-es.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 25661
+  },
+  {
+   "kategori": "monster",
+   "path": "res://assets/monster/monster-slime-kabut.png",
+   "sumber": "aset-blender/tambahan-idle/monster-slime-kabut.png",
+   "ukuran": [
+    256,
+    256
+   ],
+   "byte": 24638
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-diam.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16182
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-jalan-1.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16182
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-jalan-2.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15854
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-jalan-3.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16182
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-jalan-4.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16067
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-serang-1.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 14096
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-serang-2.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 14743
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-serang-3.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 14315
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-busur-serang-4.png",
+   "sumber": "aset-blender/job-busur.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 14534
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-diam.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15587
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-jalan-1.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15587
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-jalan-2.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15556
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-jalan-3.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15587
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-jalan-4.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 14871
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-serang-1.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 13006
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-serang-2.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 14889
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-serang-3.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 13816
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-pedang-serang-4.png",
+   "sumber": "aset-blender/petualang-rig.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 13862
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-diam.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16575
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-jalan-1.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16575
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-jalan-2.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15779
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-jalan-3.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16575
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-jalan-4.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 16359
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-serang-1.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 12587
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-serang-2.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 12356
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-serang-3.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15420
+  },
+  {
+   "kategori": "player",
+   "path": "res://assets/player/player-tongkat-serang-4.png",
+   "sumber": "aset-blender/job-tongkat.blend",
+   "ukuran": [
+    384,
+    384
+   ],
+   "byte": 15307
+  }
+ ]
+}

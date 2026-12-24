@@ -1,0 +1,165 @@
+{
+  "source": "workspace/game-mmorpg/godot-mistvale/assets/hd/menu-source/media-generation-create-one-exact-5-columns-by-0-8d14247d-7a10-4483-8684-77781121bf61.webp",
+  "icons": [
+    {
+      "tab": "upgrade",
+      "file": "menu-upgrade.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 239125,
+      "alpha_bbox": [
+        52,
+        41,
+        460,
+        473
+      ],
+      "transparent_pixels": 160303
+    },
+    {
+      "tab": "equip",
+      "file": "menu-equip.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 311328,
+      "alpha_bbox": [
+        40,
+        61,
+        472,
+        450
+      ],
+      "transparent_pixels": 136309
+    },
+    {
+      "tab": "skill",
+      "file": "menu-skill.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 298970,
+      "alpha_bbox": [
+        43,
+        59,
+        470,
+        452
+      ],
+      "transparent_pixels": 132097
+    },
+    {
+      "tab": "job",
+      "file": "menu-job.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 220119,
+      "alpha_bbox": [
+        42,
+        79,
+        470,
+        434
+      ],
+      "transparent_pixels": 163524
+    },
+    {
+      "tab": "teman",
+      "file": "menu-teman.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 203314,
+      "alpha_bbox": [
+        42,
+        54,
+        470,
+        459
+      ],
+      "transparent_pixels": 133860
+    },
+    {
+      "tab": "gacha",
+      "file": "menu-gacha.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 320335,
+      "alpha_bbox": [
+        42,
+        42,
+        469,
+        471
+      ],
+      "transparent_pixels": 137879
+    },
+    {
+      "tab": "dungeon",
+      "file": "menu-dungeon.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 328714,
+      "alpha_bbox": [
+        43,
+        50,
+        469,
+        462
+      ],
+      "transparent_pixels": 106165
+    },
+    {
+      "tab": "tambang",
+      "file": "menu-tambang.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 281106,
+      "alpha_bbox": [
+        41,
+        57,
+        471,
+        454
+      ],
+      "transparent_pixels": 147652
+    },
+    {
+      "tab": "quest",
+      "file": "menu-quest.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 263349,
+      "alpha_bbox": [
+        43,
+        64,
+        469,
+        448
+      ],
+      "transparent_pixels": 139093
+    },
+    {
+      "tab": "shop",
+      "file": "menu-shop.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 309795,
+      "alpha_bbox": [
+        42,
+        49,
+        470,
+        463
+      ],
+      "transparent_pixels": 127110
+    }
+  ]
+}

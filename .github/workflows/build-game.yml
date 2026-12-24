@@ -1,0 +1,97 @@
+name: Build Game APK
+
+on:
+  push:
+    paths:
+      - "game/**"
+      - ".github/workflows/build-game.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-mistvale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GODOT_VERSION: 4.7.2-stable
+      GODOT_TEMPLATES_DIR: 4.7.2.stable
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache Godot + export templates Android
+        id: cache-godot
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/godot-bin
+            ~/.local/share/godot/export_templates
+          key: godot-${{ env.GODOT_VERSION }}-android
+
+      - name: Install Godot headless + template Android
+        if: steps.cache-godot.outputs.cache-hit != 'true'
+        run: |
+          set -e
+          mkdir -p ~/godot-bin
+          curl -sL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          unzip -q /tmp/godot.zip -d ~/godot-bin
+          mv ~/godot-bin/Godot_v${GODOT_VERSION}_linux.x86_64 ~/godot-bin/godot
+          chmod +x ~/godot-bin/godot
+          curl -sL -o /tmp/templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          mkdir -p ~/.local/share/godot/export_templates/${GODOT_TEMPLATES_DIR}
+          unzip -q -o /tmp/templates.tpz "templates/android_*" "templates/version.txt" -d /tmp/tpz
+          mv /tmp/tpz/templates/* ~/.local/share/godot/export_templates/${GODOT_TEMPLATES_DIR}/
+          ls ~/.local/share/godot/export_templates/${GODOT_TEMPLATES_DIR}
+
+      - name: Siapkan JDK, Android SDK, keystore debug, editor settings
+        run: |
+          set -e
+          echo "JAVA_HOME=$JAVA_HOME"
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls "$ANDROID_HOME/build-tools" || true
+          mkdir -p ~/.android ~/.config/godot
+          keytool -genkeypair -v -keystore ~/.android/debug.keystore \
+            -storepass android -alias androiddebugkey -keypass android \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+          cat > ~/.config/godot/editor_settings-4.7.tres <<EOF
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/java_sdk_path = "$JAVA_HOME"
+          export/android/android_sdk_path = "$ANDROID_HOME"
+          export/android/debug_keystore = "$HOME/.android/debug.keystore"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          EOF
+
+      - name: Import proyek
+        run: ~/godot-bin/godot --headless --path game/mistvale --import || true
+
+      - name: Export APK (debug-signed, keystore dibuat di runner)
+        run: |
+          set -e
+          mkdir -p out
+          ~/godot-bin/godot --headless --path game/mistvale --export-debug "Android" "$GITHUB_WORKSPACE/out/MistvaleLegends-github.apk"
+          ls -lh out/
+
+      - name: Verifikasi APK
+        run: |
+          set -e
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)
+          "$BT/apksigner" verify --print-certs out/MistvaleLegends-github.apk | head -3
+          "$BT/aapt2" dump badging out/MistvaleLegends-github.apk | head -3
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mistvale-apk-${{ github.run_number }}
+          path: out/MistvaleLegends-github.apk
+
+      - name: Buat release supaya bisa diunduh tanpa token
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "build-mistvale-${{ github.run_number }}" \
+            out/MistvaleLegends-github.apk \
+            --title "Mistvale Legends build ${{ github.run_number }}" \
+            --notes "APK debug-signed dari GitHub Actions. Package id.my.pes.arunika."
