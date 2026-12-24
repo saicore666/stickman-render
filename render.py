@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+"""Dispatcher render: paket swarm aktif -> swarm_render.py, selain itu pipeline stickman lama di bawah."""
+import os, subprocess, sys
+if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "packages", "AKTIF")):
+    sys.exit(subprocess.run([sys.executable, "swarm_render.py"]).returncode)
 """Pipeline Blender 3D stickman di GitHub Actions.
 
 Menggantikan sementara pipeline 2D: unduh Blender 5.3.1, render scene.py
