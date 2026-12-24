@@ -63,6 +63,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version | head -1
       - name: Render chunk ${{ matrix.chunk }}
         shell: bash
         env:
@@ -101,6 +106,12 @@ jobs:
         with:
           pattern: chunk-*
           merge-multiple: true
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
       - name: Gabung chunk + audio jadi MP4 final
         shell: bash
         env:
